@@ -4,9 +4,7 @@
 ## IconTexture: 618858
 ## Notes: Improvements to the Myhtic+ Keystones
 ## Author: Banksy
-## OptionalDeps: MythicDungeonTools
 
 KeyAutoSlot.lua
 KeyOnChat.lua
 OverrideTimer.lua
-#TooltipPercentage.lua
